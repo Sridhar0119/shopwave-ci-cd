@@ -1,0 +1,24 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Env
+.env
+
+# Logs
+*.log
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jenkins
+workspace/
+
+# Docker
+*.tar
